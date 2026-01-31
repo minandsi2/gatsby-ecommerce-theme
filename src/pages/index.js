@@ -32,7 +32,7 @@ const IndexPage = () => {
         maxWidth={'500px'}
         image={'/banner1.png'}
         title={'What Is She Wearing?'}
-        subtitle={'Discover Autumn Winter 2021'}
+        subtitle={'For Who Wanna be Cute'}
         ctaText={'shop now'}
         ctaAction={goToShop}
       />
